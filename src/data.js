@@ -16,7 +16,7 @@ export const PROJECTS = [
     t: "High Frequency Trading Accelerator on FPGA",
     d: "Built an FPGA-based trading engine that processes market orders and generates trading signals without CPU involvement, achieving sub-microsecond response times with Python-verified accuracy.",
     m: "HFT · FPGA · 2026",
-    cover:"public/assets/hft.webp",
+    cover:`${import.meta.env.BASE_URL}/assets/hft.webp`,
     hasDetail: false,
 
     category: "Hardware / Engineering",
